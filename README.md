@@ -31,7 +31,7 @@ In [AirTwin X](https://github.com/Soham-o/AirTwin-X), the "copilot" answers only
 AirTwin X joins four live data sources (air-quality sensors, weather, satellite fire data and road networks) into one pipeline. It keeps running when sources fail, because real APIs time out and keys go missing. Missing sensor data falls back to a simulation, and missing fire data to a weather-based estimate. Cursor Bite loads every engine lazily, so a bare install still starts.
 
 **🧪 Keep going after the demo works.**
-All three projects have test suites running in CI, about 300 tests in Cursor Bite alone. The same habit of reading code closely got two of my fixes merged into AI-agent tooling maintained by other people.
+Cursor Bite, AirTwin X and EarthShare have test suites running in CI, about 300 tests in Cursor Bite alone. The same habit of reading code closely got two of my fixes merged into AI-agent tooling maintained by other people.
 
 ## Toolbox
 
@@ -47,6 +47,12 @@ All three projects have test suites running in CI, about 300 tests in Cursor Bit
 **Exploring next:** multi-agent frameworks such as CrewAI · voice agents · deploying Python services to Google Cloud
 
 ## The evidence
+
+### 📰 [The Neural Times](https://neural-times.sohamisonline56.workers.dev): an AI news pipeline that runs itself (live)
+
+**Problem:** AI news is scattered across papers, repositories and blogs, and much of it is repeated.<br/>
+**Approach:** scheduled jobs collect stories from arXiv, Hacker News, GitHub and 100+ sources in total, then deduplicate, cluster and score them in PostgreSQL. LLM summaries are optional; the pipeline works without one.<br/>
+**What it shows:** a deployed, scheduled automation with full-text search and an MCP server that AI assistants can query. *Live; source is private.*
 
 ### ⌨️ [Cursor Bite](https://github.com/Soham-o/cursor_bite): AI at the cursor, on your own machine
 
@@ -96,9 +102,9 @@ Deeper into AI engineering, in three directions:
 - **Automation** that removes repetitive steps from everyday work.
 - **Developer tools** that make AI systems easier to build, check and trust.
 
-I'm studying computer science at SGT University alongside this work.
+I'm a B.Tech CSE (AI & ML) student at SGT University, Gurugram (class of 2028).
 
-I'm open to open-source and research collaboration, freelance AI or automation projects, and full-time roles. If something here overlaps with what you're building, I'd like to hear about it.
+**I'm looking for an AI or automation internship in Delhi NCR or remote.** I'm also open to open-source collaboration and freelance projects. If something here overlaps with what you're building, I'd like to hear about it.
 
 <div align="center">
 
